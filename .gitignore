@@ -1,0 +1,9 @@
+# Clinical data must never be committed (also protects the real Excel files)
+*.xlsx
+*.xls
+*.csv
+# Generated outputs
+*.png
+.ipynb_checkpoints/
+.venv/
+__pycache__/
