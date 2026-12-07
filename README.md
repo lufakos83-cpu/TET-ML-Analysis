@@ -2,15 +2,16 @@
 
 Machine learning analysis of immunohistochemistry (IHC) H-score biomarkers for predicting
 **Masaoka-Koga stage** and **WHO histological risk group** in thymic epithelial tumors (TETs),
-a rare cancer where datasets are small. The code accompanies a manuscript under review and
+a rare cancer where datasets are small. The code accompanies a peer-reviewed article published in *Diagnostics* (2026) and
 focuses on honest evaluation with limited data: no information from the test split is used
 for feature selection, oversampling or model fitting.
 
 ## Associated publication
 
-Kitrou et al. "Machine Learning-Based Prediction of Masaoka-Koga Stage and WHO Histological
-Risk Group in Thymic Epithelial Tumors Using Biomarker Combinations." *Diagnostics* (MDPI),
-under review.
+Kitrou K, Mandrakis G, Tsirogiannis G, Theocharis S, Halkiopoulos C, Stamatiou Y.
+"Machine Learning-Based Prediction of Masaoka-Koga Stage and WHO Histological Risk Group in
+Thymic Epithelial Tumors Using Biomarker Combinations." *Diagnostics* 2026, 16(13), 2118.
+Published 7 July 2026. [https://doi.org/10.3390/diagnostics16132118](https://doi.org/10.3390/diagnostics16132118)
 
 ## What the pipeline does
 
